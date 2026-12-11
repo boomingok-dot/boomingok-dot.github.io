@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>伊登玩物誌｜商品動畫短片委託・作品集</title>
+<meta name="description" content="伊登玩物誌替蝦皮賣家與小品牌做 15～30 秒、會說故事的 AI 協作商品動畫短片。16 支示範作品。">
+<meta property="og:title" content="伊登玩物誌｜商品動畫短片委託">
+<meta property="og:description" content="把你的商品寫成二、三十秒的小故事。16 支示範作品、方案與合作流程。">
+<meta property="og:url" content="https://boomingok-dot.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://boomingok-dot.github.io/poster.jpg">
+<style>
+:root{--bg:#141210;--panel:#1d1a17;--line:#3a332b;--ink:#f3ede4;--mute:#b3a796;--gold:#c9a46c;--gold2:#e6c88f;}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"PingFang TC","Noto Sans TC","Heiti TC",sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:10;background:rgba(20,18,16,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:18px;height:58px}
+nav .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:2px;text-decoration:none}
+nav .brand img{width:34px;height:34px;border-radius:50%}
+nav .links{margin-left:auto;display:flex;gap:18px;font-size:14px}
+nav .links a{text-decoration:none;color:var(--mute)} nav .links a:hover{color:var(--gold2)}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:600;text-decoration:none;font-size:15px;transition:.2s}
+.btn.pri{background:var(--gold);color:#1a140c} .btn.pri:hover{background:var(--gold2)}
+.btn.ghost{border:1px solid var(--line);color:var(--ink)} .btn.ghost:hover{border-color:var(--gold)}
+nav .btn{padding:7px 16px;font-size:13px}
+.hero{padding:70px 0 40px;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:30px}
+.kicker{color:var(--gold);font-size:14px;letter-spacing:3px}
+h1{font-size:clamp(32px,5vw,54px);line-height:1.25;margin:12px 0 16px;letter-spacing:1px}
+h1 em{font-style:normal;color:var(--gold2)}
+.lead{color:var(--mute);font-size:17px;max-width:560px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.stats{display:flex;gap:28px;margin-top:30px;flex-wrap:wrap}
+.stats b{display:block;font-size:26px;color:var(--gold2)} .stats span{font-size:13px;color:var(--mute)}
+.hero .host{justify-self:center;width:min(100%,340px);animation:bob 3.2s ease-in-out infinite;filter:drop-shadow(0 18px 30px rgba(0,0,0,.5))}
+@keyframes bob{50%{transform:translateY(-10px) rotate(-1.5deg)}}
+.strip{display:flex;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);margin-top:46px}
+.strip .track{display:flex;animation:slide 60s linear infinite}
+.strip img{height:150px;border-radius:10px;opacity:.85;margin-right:10px}
+@keyframes slide{to{transform:translateX(-50%)}}
+section{padding:64px 0;border-top:1px solid var(--line);scroll-margin-top:64px}
+h2{font-size:clamp(24px,3.2vw,34px);margin:0 0 8px;letter-spacing:1px}
+.sub{color:var(--mute);margin:0 0 28px}
+.film{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line);aspect-ratio:16/9;background:#000}
+.film img,.film iframe{width:100%;height:100%;object-fit:cover;border:0;display:block}
+.film img{filter:blur(8px) brightness(.55);transform:scale(1.06)}
+.film .soon{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:rgba(0,0,0,.55);text-align:center;gap:6px}
+.film .soon b{font-size:20px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.chip{border:1px solid var(--line);background:transparent;color:var(--mute);padding:7px 15px;border-radius:999px;font-size:14px;cursor:pointer;font-family:inherit}
+.chip.on,.chip:hover{border-color:var(--gold);color:var(--gold2)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;transition:.25s}
+.card:hover{transform:translateY(-4px);border-color:var(--gold)}
+.card .th{position:relative;aspect-ratio:9/16;overflow:hidden;background:#000}
+.card .th img{width:100%;height:100%;object-fit:cover;display:block;transition:.4s}
+.card:hover .th img{transform:scale(1.04)}
+.card .no{position:absolute;top:10px;left:10px;background:rgba(0,0,0,.65);font-size:12px;padding:2px 9px;border-radius:999px;letter-spacing:1px}
+.card .play{position:absolute;right:10px;bottom:10px;width:34px;height:34px;border-radius:50%;background:var(--gold);color:#1a140c;display:flex;align-items:center;justify-content:center;font-size:13px;opacity:0;transition:.25s}
+.card:hover .play{opacity:1} .nolink .play{display:none}
+.card .tx{padding:12px 14px 14px}
+.card h3{font-size:15px;margin:0 0 8px;line-height:1.45}
+.card .tag{display:inline-block;font-size:12px;color:var(--gold2);border:1px solid #5a4a33;padding:1px 9px;border-radius:999px;margin:0 6px 6px 0}
+.card .meta{font-size:12px;color:var(--mute)}
+.note{font-size:13px;color:var(--mute);margin-top:18px}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;counter-reset:s}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 16px;position:relative}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:-13px;left:16px;width:28px;height:28px;border-radius:50%;background:var(--gold);color:#1a140c;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:14px}
+.step h4{margin:8px 0 6px;font-size:16px} .step p{margin:0;font-size:13.5px;color:var(--mute)}
+.split{display:grid;grid-template-columns:1fr 240px;gap:30px;align-items:center}
+.split img{width:100%}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.plan{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px 20px;position:relative}
+.plan.hot{border:2px solid var(--gold);background:#231d16}
+.plan .badge{position:absolute;top:-12px;right:18px;background:var(--gold);color:#1a140c;font-size:12px;font-weight:700;padding:2px 12px;border-radius:999px}
+.plan h3{margin:0;font-size:18px} .plan .price{font-size:30px;font-weight:700;color:var(--gold2);margin:6px 0 10px}
+.plan .price small{font-size:14px;color:var(--mute);font-weight:400}
+.plan ul{margin:0;padding-left:18px;font-size:14px;color:var(--mute)} .plan li{margin:3px 0}
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.why div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+.why b{display:block;font-size:16px;margin-bottom:6px;color:var(--gold2)} .why p{margin:0;font-size:13.5px;color:var(--mute)}
+details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600;list-style:none} summary::-webkit-details-marker{display:none} summary::after{content:"＋";float:right;color:var(--gold)}
+details[open] summary::after{content:"－"} details p{color:var(--mute);margin:10px 0 0;font-size:14.5px}
+.contact{background:linear-gradient(135deg,#2a2118,#16130f);border:1px solid #5a4a33;border-radius:20px;padding:36px;display:grid;grid-template-columns:1fr 220px;gap:20px;align-items:center}
+.contact img{width:100%;max-width:220px}
+.contact h2{margin-bottom:10px} .contact p{color:var(--mute);margin:0 0 20px}
+.contact .mail{font-size:18px;color:var(--gold2);word-break:break-all}
+footer{padding:30px 0 50px;color:var(--mute);font-size:13px;text-align:center}
+.todo{background:#4a2c12;color:#ffd9a8;font-size:12px;padding:1px 6px;border-radius:4px}
+@media (max-width:900px){
+ .hero .wrap,.split,.contact{grid-template-columns:1fr}
+ .hero .host{width:220px;order:-1}
+ .steps{grid-template-columns:1fr 1fr} .plans,.why{grid-template-columns:1fr 1fr}
+ section{scroll-margin-top:92px}
+ nav .wrap{flex-wrap:wrap;height:auto;padding-top:10px;padding-bottom:8px;row-gap:6px} nav .btn{margin-left:auto}
+ nav .links{order:3;width:100%;margin-left:0;overflow-x:auto;white-space:nowrap;gap:16px}
+ .split img,.contact img{width:180px;justify-self:center}
+}
+@media (max-width:560px){
+ .steps,.plans,.why{grid-template-columns:1fr}
+ .grid{grid-template-columns:1fr 1fr;gap:12px}
+ .card h3{font-size:14px} .contact{padding:26px 20px}
+ section{padding:48px 0}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="brand" href="#top"><img src="logo.webp" alt="">伊登玩物誌</a>
+  <div class="links"><a href="#works">作品</a><a href="#how">怎麼做</a><a href="#plans">方案</a><a href="#faq">常見問題</a></div>
+  <a class="btn pri" href="#contact">合作洽談</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <div>
+    <div class="kicker">AI 協作商品動畫短片｜廣告短片委託</div>
+    <h1>你的商品，<br>值得一支<br><em>會說故事</em>的短片。</h1>
+    <p class="lead">現在是多媒體行銷的時代，花得少，也能被看見。伊登玩物誌替蝦皮賣家與小品牌，把商品寫成二、三十秒的小故事——從開場第一秒就想辦法讓人停下來。</p>
+    <div class="cta"><a class="btn pri" href="#contact">聊聊你的商品</a><a class="btn ghost" href="#works">先看作品 ↓</a></div>
+    <div class="stats">
+      <div><b>16</b><span>支示範作品</span></div>
+      <div><b>十多種</b><span>畫風，依商品挑</span></div>
+      <div><b>約 3 週</b><span>付訂金到交件</span></div>
+    </div>
+  </div>
+  <img class="host" src="S27.webp" alt="伊登玩物誌的導演分身">
+</div>
+<div class="strip"><div class="track" id="strip"></div></div>
+<div class="wrap"><p class="note" style="margin-top:12px">以下示範作品皆為伊登玩物誌自製，非品牌委託；片中品牌與伊登玩物誌無合作關係。</p></div>
+</header>
+
+<section id="film"><div class="wrap">
+  <h2>作品集 Vol.1｜一次看完 16 支</h2>
+  <p class="sub">每支都附幕後拆解：故事怎麼想、畫面怎麼做。</p>
+  <div class="film" id="film-box">
+    <img src="poster.jpg" alt="作品集 Vol.1 影片封面">
+    <div class="soon"><b>影片準備上架中</b><span class="note">上架後，這裡會直接播放；下方每張作品卡也會跳到對應段落。</span><span class="note">示範作品皆為伊登玩物誌自製，非品牌委託。</span></div>
+  </div>
+</div></section>
+
+<section id="works"><div class="wrap">
+  <h2>作品</h2>
+  <p class="sub">騎車、釣魚水族、居家、出遊——每支都從「誰會買、他的痛點」出發，再決定故事和畫風。</p>
+  <div class="chips" id="chips"></div>
+  <div class="grid" id="grid"></div>
+  <p class="note">以上為伊登玩物誌自製、原用於蝦皮聯盟分潤與自家賣場的短片，非品牌委託；片中品牌與伊登玩物誌無合作關係。</p>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <div class="split">
+    <div>
+      <h2>怎麼合作</h2>
+      <p class="sub">先把故事和畫風給你看，你點頭了才開始做。</p>
+    </div>
+    <img src="S23.webp" alt="">
+  </div>
+  <div class="steps">
+    <div class="step"><h4>填需求單</h4><p>商品、想放的平台、想打動的客人，附 3～5 張商品實拍照。</p></div>
+    <div class="step"><h4>報價與確認</h4><p>依方案報價；確認後付訂金 50% 開工。</p></div>
+    <div class="step"><h4>故事提案</h4><p>2 個工作天交 2 個故事方向：一句鉤子＋九宮格分鏡草圖＋畫風參考，選 1 個。</p></div>
+    <div class="step"><h4>設定圖</h4><p>3 個工作天交商品設定圖，和實拍照並排核對外觀、比例、顏色、Logo。</p></div>
+    <div class="step"><h4>初版與定稿</h4><p>確認設定圖後 5 個工作天交初版，含 2 次修改（快速版 1 次）；尾款付清後交成品。</p></div>
+  </div>
+  <p class="note">標準版付訂金後約 3 週交件；工作天數不含你回覆的時間。快速版不做故事提案，直接從設定圖開始。</p>
+</div></section>
+
+<section id="plans"><div class="wrap">
+  <h2>方案</h2>
+  <p class="sub">價格透明，加購項目逐項列出。實際金額以報價單為準。</p>
+  <div class="plans">
+    <div class="plan"><h3>A 快速版</h3><div class="price">NT$2,980</div>
+      <ul><li>15～20 秒，9:16 直式</li><li>1 種畫風，不做故事提案</li><li>修改 1 次</li><li>適合：先試試看、單一賣點</li></ul></div>
+    <div class="plan hot"><span class="badge">主推</span><h3>B 標準版</h3><div class="price">NT$6,800</div>
+      <ul><li>20～30 秒，9:16＋1:1</li><li>故事提案 2 選 1、九宮格分鏡草圖</li><li>送 2 個開頭版本（可做 A/B 測試）</li><li>修改 2 次</li></ul></div>
+    <div class="plan"><h3>C 系列</h3><div class="price">NT$17,800 <small>／3 支</small></div>
+      <ul><li>同品牌 3 個情境，規格同 B</li><li>每支約 5,933，每支省 867</li><li>另有 5 支 NT$27,800</li><li>D 月包：每月 4 支 NT$21,800，3 個月起簽、期間不能解約，每月限 2 位</li></ul></div>
+  </div>
+  <p class="note">要投放蝦皮的，商品安裝、使用的畫面建議加購「實拍＋動畫混合」（+NT$2,000），蝦皮對 AI 演出商品運作的影片可能降低曝光或移除掛品。其他加購：多一個尺寸、加急、付費廣告授權、原始檔等，報價時逐項列出。以個人名義收款，需要發票請事先提出。<br>
+  <b style="color:var(--gold2)">開幕優惠：</b>前 3 位客戶的 B 方案 NT$6,100（條件：成品收錄作品集，並提供一段使用回饋）。</p>
+</div></section>
+
+<section id="why"><div class="wrap">
+  <h2>為什麼找伊登玩物誌</h2>
+  <p class="sub">不是套模板，是替你的商品寫一個故事。</p>
+  <div class="why">
+    <div><b>先想買家</b><p>先定誰會買、他卡在哪裡，開場第一秒就打中那個痛點。</p></div>
+    <div><b>畫風量身挑</b><p>漫畫、黏土、浮世繪、像素、水墨……依商品和客群選。</p></div>
+    <div><b>商品不畫錯</b><p>先做商品設定圖，和實拍照並排逐項核對；每個鏡頭都抽格檢查。</p></div>
+    <div><b>懂這些題材</b><p>騎車、釣魚水族、居家、出遊，本來就是伊登玩物誌在拍的生活。</p></div>
+  </div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <div class="split">
+    <div><h2>常見問題</h2><p class="sub">還有其他問題，直接來信問。</p></div>
+    <img src="S22.webp" alt="">
+  </div>
+  <details><summary>影片是 AI 做的嗎？</summary><p>是 AI 協作：畫面、配樂與分鏡草圖含 AI 生成；故事、剪輯、字卡與商品核對由伊登玩物誌負責。商品外觀會先做設定圖並排核對，由你確認後才定稿。各平台的 AI 內容標示，伊登玩物誌會提供說明。</p></details>
+  <details><summary>做好的影片可以怎麼用？</summary><p>方案內含：你自己的賣場商品頁與短影音、自己的社群帳號自然發文、店內螢幕，永久使用、只限本件商品。要付費投放廣告、給經銷商或 KOL 使用，加購廣告授權；想要著作權與原始檔全部歸你，可以選買斷版（方案價 +50%）。</p></details>
+  <details><summary>多久可以拿到？</summary><p>標準版從付訂金到交件約 3 週（不含你確認的時間）。趕檔期可以談加急，檔期允許才接。</p></details>
+  <details><summary>不滿意怎麼辦？</summary><p>故事提案階段就讓你選方向；兩個都不合適可以免費再提一輪。初版後含 2 次修改（快速版不做提案、含 1 次修改），意見一次列齊就好。</p></details>
+  <details><summary>我的成品會被放出來嗎？</summary><p>預設會收錄在伊登玩物誌作品集；不希望收錄，請在簽約前提出，另行討論（開幕優惠需同意收錄）。</p></details>
+  <details><summary>能保證銷量或觀看數嗎？</summary><p>不能保證。伊登玩物誌負責把故事和畫面做好、把商品畫對；銷量、觀看數和平台審核結果，會受商品、價格、投放方式等很多因素影響。</p></details>
+  <details><summary>可以取消嗎？</summary><p>可以，依進度處理：故事提案交付前取消，退一半訂金；提案交付後到初版前，訂金不退；初版交付後需付全額。快速版開工後取消，訂金不退。月包前 3 個月不能解約。伊登玩物誌因自身原因無法完成時，全額退款。</p></details>
+  <details><summary>可以開發票嗎？</summary><p>目前以個人名義收款，不開立發票；需要發票請在確認前提出，另行報價。</p></details>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="contact">
+    <div>
+      <h2>如果你需要一部動人的短影片，來聊聊。</h2>
+      <p>來信說說你的商品和想放的平台，伊登玩物誌會在 1 個工作天內回覆。</p>
+      <div class="cta" style="margin-top:0">
+        <a class="btn pri" href="mailto:booming.ok@gmail.com?subject=%E5%95%86%E5%93%81%E7%9F%AD%E7%89%87%E5%90%88%E4%BD%9C%E6%B4%BD%E8%AB%87">寫信洽談</a>
+        <!-- 需求單表單做好後加回：<a class="btn ghost" href="表單網址">填需求單</a> -->
+      </div>
+      <p style="margin:16px 0 0">📩 <span class="mail">booming.ok@gmail.com</span></p>
+    </div>
+    <img src="S26.webp" alt="">
+  </div>
+</div></section>
+
+<footer>© 2026 伊登玩物誌（YouTube <a href="https://www.youtube.com/@Eden.Designer">@Eden.Designer</a>）｜商品動畫短片・廣告短片委託</footer>
+
+<script>
+// 作品集長片上架後填入 YouTube 影片 ID（不公開影片），作品卡會跳到對應秒數。
+const VIDEO_ID = '';
+const CATS = ['全部','騎車','釣魚水族','居家','出遊'];
+const W = [ // [No, 標題, 畫風, 商品類別, 分類, 作品集長片秒數]
+ [1,'他一路狂指油箱，我以為他餓了','黑白漫畫＋一色','安全帽藍牙對講機','騎車',40],
+ [2,'路再爛，牠都不放手','3D 動畫電影','機車手機架','騎車',82],
+ [3,'整排等紅燈的人都在抖，只有他在笑','羊毛氈定格','暖暖包','騎車',122],
+ [4,'騎了三百公里，照片裡沒有我','拼貼手帳','全景相機','騎車',162],
+ [5,'中了大魚，網子只裝得下魚頭','寫實光影','不鏽鋼大抄網','釣魚水族',205],
+ [6,'全船最小的，說要釣最大的','熱血漫畫','計數捲線器','釣魚水族',243],
+ [7,'天黑了，牠才開始說話','東方水墨','夜光變色魚漂','釣魚水族',284],
+ [8,'「房東，這房子我住不下去了」','黏土定格','魚缸圓桶過濾器','釣魚水族',324],
+ [9,'整個抽屜的線都在打架，只有牠自己回家','扁平動畫','磁吸充電線','居家',372],
+ [10,'他每次出場，都只活一次','浮世繪','洗衣球','居家',409],
+ [11,'沙發底下那位，住了一年沒付過房租','16-bit 像素','乾濕兩用拖把','居家',446],
+ [12,'這瓶裡，住著一個人','手繪插畫','空間擴香','居家',485],
+ [13,'有一種香味，叫做「屬於你」','手繪＋實品合成','擴香瓶','居家',524],
+ [14,'這張紙，會冒煙','立體紙雕','溫泉泡湯券（訂位教學）','出遊',565],
+ [15,'老師，紙不夠大','日式水彩手繪','溫泉泡湯券（家庭）','出遊',613],
+ [16,'【自動回覆】我不在座位上，我在泡湯','80 年代城市插畫','溫泉泡湯券（上班族）','出遊',652],
+];
+const pad = n => String(n).padStart(2,'0');
+const grid = document.getElementById('grid'), chips = document.getElementById('chips');
+function link(t){ return VIDEO_ID ? `https://www.youtube.com/watch?v=${VIDEO_ID}&t=${t}s` : '#film'; }
+function render(cat){
+  grid.innerHTML = W.filter(w => cat==='全部' || w[4]===cat).map(w => `
+  <a class="card${VIDEO_ID?'':' nolink'}" href="${link(w[5])}" ${VIDEO_ID?'target="_blank" rel="noopener"':''}>
+    <div class="th"><img loading="lazy" src="thumbs/No${pad(w[0])}.webp" alt="${w[1]}"><span class="no">No.${pad(w[0])}</span><span class="play">▶</span></div>
+    <div class="tx"><h3>${w[1]}</h3><span class="tag">${w[2]}</span><div class="meta">${w[4]}｜${w[3]}</div></div>
+  </a>`).join('');
+}
+CATS.forEach((c,i) => { const b=document.createElement('button'); b.className='chip'+(i?'':' on'); b.textContent=c;
+  b.onclick=()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on')); b.classList.add('on'); render(c);}; chips.appendChild(b); });
+render('全部');
+const imgs = W.map(w=>`<img src="thumbs/No${pad(w[0])}.webp" alt="">`).join('');
+document.getElementById('strip').innerHTML = imgs + imgs;
+if (VIDEO_ID) document.getElementById('film-box').innerHTML =
+  `<iframe src="https://www.youtube-nocookie.com/embed/${VIDEO_ID}" title="作品集 Vol.1" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+</script>
+</body>
+</html>
