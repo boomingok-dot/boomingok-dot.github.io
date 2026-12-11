@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>伊登玩物誌｜商品動畫短片委託・作品集</title>
-<meta name="description" content="伊登玩物誌替蝦皮賣家與小品牌做 15～30 秒、會說故事的 AI 協作商品動畫短片。16 支示範作品。">
+<meta name="description" content="伊登玩物誌替蝦皮賣家與小品牌做 15～30 秒、會說故事的 AI 協作商品動畫短片。19 支示範作品。">
 <meta property="og:title" content="伊登玩物誌｜商品動畫短片委託">
-<meta property="og:description" content="把你的商品寫成二、三十秒的小故事。16 支示範作品、方案與合作流程。">
+<meta property="og:description" content="把你的商品寫成二、三十秒的小故事。19 支示範作品、方案與合作流程。">
 <meta property="og:url" content="https://boomingok-dot.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://boomingok-dot.github.io/poster.jpg">
@@ -125,7 +125,7 @@ footer{padding:30px 0 50px;color:var(--mute);font-size:13px;text-align:center}
     <p class="lead">現在是多媒體行銷的時代，花得少，也能被看見。伊登玩物誌替蝦皮賣家與小品牌，把商品寫成二、三十秒的小故事——從開場第一秒就想辦法讓人停下來。</p>
     <div class="cta"><a class="btn pri" href="#contact">聊聊你的商品</a><a class="btn ghost" href="#works">先看作品 ↓</a></div>
     <div class="stats">
-      <div><b>16</b><span>支示範作品</span></div>
+      <div><b>19</b><span>支示範作品</span></div>
       <div><b>十多種</b><span>畫風，依商品挑</span></div>
       <div><b>約 3 週</b><span>付訂金到交件</span></div>
     </div>
@@ -147,7 +147,7 @@ footer{padding:30px 0 50px;color:var(--mute);font-size:13px;text-align:center}
 
 <section id="works"><div class="wrap">
   <h2>作品</h2>
-  <p class="sub">騎車、釣魚水族、居家、出遊——每支都從「誰會買、他的痛點」出發，再決定故事和畫風。</p>
+  <p class="sub">騎車、釣魚水族、居家、出遊、3C 周邊——每支都從「誰會買、他的痛點」出發，再決定故事和畫風。</p>
   <div class="chips" id="chips"></div>
   <div class="grid" id="grid"></div>
   <p class="note">以上為伊登玩物誌自製、原用於蝦皮聯盟分潤與自家賣場的短片，非品牌委託；片中品牌與伊登玩物誌無合作關係。</p>
@@ -231,9 +231,9 @@ footer{padding:30px 0 50px;color:var(--mute);font-size:13px;text-align:center}
 
 <script>
 // 作品集長片上架後填入 YouTube 影片 ID（不公開影片），作品卡會跳到對應秒數。
-const VIDEO_ID = '';
-const CATS = ['全部','騎車','釣魚水族','居家','出遊'];
-const W = [ // [No, 標題, 畫風, 商品類別, 分類, 作品集長片秒數]
+const VIDEO_ID = 'FAF5GRWC-n8';
+const CATS = ['全部','騎車','釣魚水族','居家','出遊','3C 周邊'];
+const W = [ // [No, 標題, 畫風, 商品類別, 分類, 作品集長片秒數, 單支影片（不在作品集長片裡的作品）]
  [1,'他一路狂指油箱，我以為他餓了','黑白漫畫＋一色','安全帽藍牙對講機','騎車',40],
  [2,'路再爛，牠都不放手','3D 動畫電影','機車手機架','騎車',82],
  [3,'整排等紅燈的人都在抖，只有他在笑','羊毛氈定格','暖暖包','騎車',122],
@@ -250,13 +250,16 @@ const W = [ // [No, 標題, 畫風, 商品類別, 分類, 作品集長片秒數]
  [14,'這張紙，會冒煙','立體紙雕','溫泉泡湯券（訂位教學）','出遊',565],
  [15,'老師，紙不夠大','日式水彩手繪','溫泉泡湯券（家庭）','出遊',613],
  [16,'【自動回覆】我不在座位上，我在泡湯','80 年代城市插畫','溫泉泡湯券（上班族）','出遊',652],
+ [17,'凌晨兩點，只有你的滑鼠還在吵','日劇深夜光影','靜音滑鼠','3C 周邊',0,'videos/No17.mp4'],
+ [18,'我只是剪了一條線，室友以為我開外掛','日系校園動畫','無線電競滑鼠','3C 周邊',0,'videos/No18.mp4'],
+ [19,'客戶說再改最後一版，這是第 27 版','瑞士平面設計','人體工學滑鼠','3C 周邊',0,'videos/No19.mp4'],
 ];
 const pad = n => String(n).padStart(2,'0');
 const grid = document.getElementById('grid'), chips = document.getElementById('chips');
-function link(t){ return VIDEO_ID ? `https://www.youtube.com/watch?v=${VIDEO_ID}&t=${t}s` : '#film'; }
+function link(w){ return w[6] || (VIDEO_ID ? `https://www.youtube.com/watch?v=${VIDEO_ID}&t=${w[5]}s` : '#film'); }
 function render(cat){
   grid.innerHTML = W.filter(w => cat==='全部' || w[4]===cat).map(w => `
-  <a class="card${VIDEO_ID?'':' nolink'}" href="${link(w[5])}" ${VIDEO_ID?'target="_blank" rel="noopener"':''}>
+  <a class="card${(VIDEO_ID||w[6])?'':' nolink'}" href="${link(w)}" ${(VIDEO_ID||w[6])?'target="_blank" rel="noopener"':''}>
     <div class="th"><img loading="lazy" src="thumbs/No${pad(w[0])}.webp" alt="${w[1]}"><span class="no">No.${pad(w[0])}</span><span class="play">▶</span></div>
     <div class="tx"><h3>${w[1]}</h3><span class="tag">${w[2]}</span><div class="meta">${w[4]}｜${w[3]}</div></div>
   </a>`).join('');
